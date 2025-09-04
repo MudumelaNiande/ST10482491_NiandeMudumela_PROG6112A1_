@@ -151,6 +151,7 @@ public class ST10482491_PROG6112A1 {
             else if(choice.equals("6")){
                 running = false;
                 Series.exitSeriesApplication(running);
+                //second commit
             }
         }
         
